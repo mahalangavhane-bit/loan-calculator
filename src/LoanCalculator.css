@@ -1,13 +1,9 @@
-@media(max-width:500px) {
-    .container{
-        width: 90%;
-    }
-}
+
 body{
     margin: 0;
     font-family: Arial,Arial, Helvetica, sans-serif;
     background: linear-gradient(135deg, #1d2671, #c33764);
-    height: 100vh;
+    min-height: 100vh;
     display:flex;
     justify-content: center;
     align-items: center;
@@ -16,7 +12,8 @@ body{
     background:rgba(255, 255, 255, 0.9);
     padding: 30px;
     border-radius: 15px;
-    width: 350px;
+    width: 90%;
+    max-width: 400px;;
     box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
     text-align: center;
 }
@@ -29,13 +26,21 @@ input, select {
     font-size: 16px;
 }
 button {
-    width: 140px;
+    width: 100%;
     padding: 10px ;
-    margin: 10px;
+    margin-top: 10px;
     background: #007bff;
     color: white;
     font-size: 16px;
     border: none;
     border-radius: 8px;
     cursor: pointer;
+}
+button:hover{
+    background: #0056b3;
+}
+@media(max-width:500px) {
+    .container{
+        padding: 20px;
+    }
 }
